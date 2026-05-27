@@ -336,7 +336,7 @@ If all dependencies are installed correctly, the project should execute without 
 
 # 👨‍💻 Authors
 
-Student Project — Multimodal Emotion Recognition System
+Student Project — Multimodal Emotion Recognition System | Challa Harshitha
 
 Developed using:
 - Deep Learning
