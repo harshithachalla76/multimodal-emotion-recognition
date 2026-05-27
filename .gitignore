@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
